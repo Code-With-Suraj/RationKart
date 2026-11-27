@@ -1,0 +1,8 @@
+{
+  "name": "RationKart",
+  "description": "Store & Inventory Management Software — Manage inventory, stock receiving, site-wise material requests, approvals, returns, and closing stock across every location.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
